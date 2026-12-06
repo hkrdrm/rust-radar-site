@@ -16,6 +16,8 @@ const description =
   "Open-source, self-hosted live US radar and hurricane tracker. NOAA MRMS radar every two minutes, National Hurricane Center storms, GOES satellite and 72-hour replay. Rust server, web map and Linux desktop app.";
 
 export const metadata: Metadata = {
+  // Absolute URLs in link previews (og:image) use the real domain, not the *.vercel.app one.
+  metadataBase: new URL("https://rust-radar.bitspace.ink"),
   title: "rust-radar: your own live hurricane radar",
   description,
   openGraph: {
